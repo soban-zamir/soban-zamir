@@ -58,7 +58,8 @@
 
 <h1>🏛️ Affiliations</h1>
 
-* **Research Institute for Microwave & Millimeter-wave Studies**
+* **Research Institute for Microwave & Millimeter-wave Studies (RIMMS)**
+* **School of Electrical Engineering & Computer Science (SEECS)**
 
 <h1>References</h1>
 
