@@ -61,6 +61,3 @@
 * **Research Institute for Microwave & Millimeter-wave Studies (RIMMS)**
 * **School of Electrical Engineering & Computer Science (SEECS)**
 
-<h1>References</h1>
-
-* **Dr. Muhammad M. Tahseen, Assistant Professor & HoD RF & Microwave Engineering, SEECS, NUST, H-12 (mustafa.tahseen@seecs.edu.pk)**
