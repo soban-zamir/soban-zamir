@@ -29,19 +29,10 @@
       <img src="https://skillicons.dev/icons?i=matlab" height="65" />
     </td>
     <td align="center" width="180">
-      <img src="https://skillicons.dev/icons?i=visualstudio" height="65" />
-    </td>
-    <td align="center" width="180">
       <img src="https://img.shields.io/badge/CST-005B96?style=for-the-badge&logoColor=white" height="55" />
     </td>
     <td align="center" width="180">
       <img src="https://img.shields.io/badge/Keysight_ADS-E4002B?style=for-the-badge&logoColor=white" height="55" />
-    </td>
-    <td align="center" width="180">
-      <img src="https://img.shields.io/badge/OrCAD_PSpice-00843D?style=for-the-badge&logoColor=white" height="55" />
-    </td>
-    <td align="center" width="180">
-      <img src="https://img.shields.io/badge/Proteus-1D3E6E?style=for-the-badge&logoColor=white" height="55" />
     </td>
   </tr>
   <tr>
