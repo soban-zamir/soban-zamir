@@ -1,4 +1,4 @@
-<h1 align="center">Hey there, I'm Soban👋</h1>
+<h1 align="center">Soban here👋</h1>
 
 <p align="center">
   <a href="mailto:msz.paf@gmail.com">
@@ -46,11 +46,8 @@
   </tr>
   <tr>
     <td align="center"><b>MATLAB</b></td>
-    <td align="center"><b>Visual Studio</b></td>
     <td align="center"><b>CST Microwave Studio</b></td>
     <td align="center"><b>Keysight ADS</b></td>
-    <td align="center"><b>OrCAD PSpice</b></td>
-    <td align="center"><b>Proteus Suite</b></td>
   </tr>
 </table>
 
